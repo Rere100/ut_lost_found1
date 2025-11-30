@@ -1,0 +1,84 @@
+/* style.css - تصميم قريب من ثيم جامعة تبوك (أخضر + ذهبي) */
+/* ملاحظة: الألوان مستوحاة من الأخضر والذهبي المستخدمين في هوية الجامعة. */
+:root {
+  --ut-green: #025713; /* أخضر داكن */
+  --ut-gold: #AF9934; /* ذهبي */
+  --ut-green-light: #85BA8E; /* أخضر فاتح */
+  --ut-khaki: #F0E69F; /* كاكي فاتح */
+  --ut-white: #FCFFFD; /* أبيض شبه نقي */
+  --text: #222;
+  --muted: #666;
+  --bg: #f8f9fa;
+  --danger: #d9534f;
+  --success: #2ecc71;
+}
+* {
+ box-sizing: border-box; 
+}
+html {
+ font-family: Tahoma, Arial, "Segoe UI", sans-serif;
+  }
+body {
+ margin: 0; color: var(--text); background: var(--bg);
+.container { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+
+
+}
+.flex { display: flex; }
+.center { align-items: center; }
+.between { justify-content: space-between; }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(12, 1fr); }
+.grid .wide { grid-column: span 6; }
+@media (max-width: 768px) { .grid { grid-template-columns: repeat(1, 1fr); } .grid .wide { grid-column: span 1; } }
+
+/* رأس الموقع */
+.ut-header { background: var(--ut-green); color: white; border-bottom: 4px solid var(--ut-gold); }
+.ut-header .logo { width: 56px; height: auto; margin-left: 12px; }
+.site-title { margin: 0; font-size: 1.4rem; }
+.site-subtitle { margin: 0; color: #e8e8e8; font-size: 0.9rem; }
+.nav { list-style: none; display: flex; gap: .75rem; padding: 0; margin: 0; }
+.nav a { color: white; text-decoration: none; padding: .4rem .8rem; border-radius: 4px; }
+.nav a:hover { background: rgba(255,255,255,.12); }
+
+/* أزرار */
+.btn { background: var(--ut-gold); color: #1a1a1a; padding: .45rem .9rem; border: none; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn:hover { filter: brightness(0.95); }
+.btn-green { background: var(--ut-green); color: white; }
+.btn-outline { background: transparent; color: green; border: 1px solid green; }
+.btn-danger { background: var(--danger); color: white; }
+.btn-gold { background: var(--ut-gold); color: #1a1a1a; }
+
+/* أقسام */
+.filters { background: white; border: 1px solid #eee; padding: 1rem; border-radius: 6px; margin-top: 1rem; }
+.filters label { display: block; color: var(--muted); }
+.filters input, .filters select, textarea { width: 100%; padding: .5rem; border: 1px solid #ddd; border-radius: 4px; }
+
+.cards .cards-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .cards .cards-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .cards .cards-grid { grid-template-columns: repeat(1, 1fr); } }
+.card { background: white; border: 1px solid #eee; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+.card .thumb img, .detail-img { width: 100%; height: 200px; object-fit: cover; background: #f0f0f0; }
+.placeholder { height: 200px; background: linear-gradient(135deg, var(--ut-green-light), var(--ut-khaki)); color: #333; display:flex; align-items:center; justify-content:center; }
+.card-body { padding: .9rem; }
+.badge { display: inline-block; padding: .2rem .5rem; border-radius: 4px; font-size: .75rem; color: white; }
+.badge.success { background: var(--success); }
+.badge.danger { background: var(--danger); }
+.muted { color: var(--muted); font-size: .9rem; }
+.actions { margin-top: .5rem; display: flex; gap: .5rem; }
+.inline { display: inline-flex; gap: .3rem; align-items: center; }
+.table { width: 100%; border-collapse: collapse; background: white; margin-top: 1rem; }
+.table th, .table td { border: 1px solid #eee; padding: .5rem; text-align: center; }
+.stat { background: white; border: 1px solid #eee; border-radius: 6px; padding: 1rem; text-align: center; }
+
+/* الفوتر */
+.ut-footer { margin-top: 2rem; background: var(--ut-green); color: #fff; border-top: 4px solid var(--ut-gold); }
+.ut-footer p { margin: 0; }
+
+/* نماذج الدخول */
+.auth { background: white; border: 1px solid #eee; padding: 1rem; border-radius: 6px; margin-top: 1rem; }
+.alert { padding: .6rem; border-radius: 4px; }
+.alert-danger { background: #ffe6e6; color: #a94442; border: 1px solid #f5c2c0; }
+
+
+
+
